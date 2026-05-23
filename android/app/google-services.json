@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "91228111393",
+    "project_id": "dictionarysystem",
+    "storage_bucket": "dictionarysystem.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:91228111393:android:2b3fd8359756ec779a9960",
+        "android_client_info": {
+          "package_name": "com.khadz.dictionarysystem"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBurPtd8sQZW5PaskOrf0KthZpe9RlLc3c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
